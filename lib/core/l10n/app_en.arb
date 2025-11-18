@@ -1,0 +1,56 @@
+{
+  "@@locale": "en",
+  "appTitle": "Tic Tac Toe",
+  "newGame": "New Game",
+  "history": "History",
+  "settings": "Settings",
+  "player": "Player",
+  "playerX": "Player X",
+  "playerO": "Player O",
+  "playerTurn": "{player}'s turn",
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "playerWins": "{player} wins!",
+  "@playerWins": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "draw": "It's a draw!",
+  "gridSize": "Grid Size",
+  "gridSizeOption": "{size}x{size}",
+  "@gridSizeOption": {
+    "placeholders": {
+      "size": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Play Again",
+  "backToMenu": "Back to Menu",
+  "gameHistory": "Game History",
+  "noGamesYet": "No games played yet",
+  "winner": "Winner",
+  "moves": "Moves",
+  "duration": "Duration",
+  "date": "Date",
+  "clearHistory": "Clear History",
+  "confirmClearHistory": "Are you sure you want to clear all game history?",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "darkMode": "Dark Mode",
+  "lightMode": "Light Mode",
+  "systemMode": "System Mode",
+  "ongoing": "Ongoing",
+  "errorLoadingHistory": "Failed to load game history",
+  "errorClearingHistory": "Failed to clear history",
+  "retry": "Retry",
+  "theme": "Theme"
+}
